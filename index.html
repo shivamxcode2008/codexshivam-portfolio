@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODEXSHIVAM | Developer OS</title>
+    <!-- Premium Cinematic & Technical Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Syncopate:wght@400;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- SVG Icons (Lucide) via CDN for premium icon system -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SYSTEM BOOT SCREEN -->
+    <div id="boot-screen">
+        <div class="boot-content">
+            <p>INITIALIZING CODEXSHIVAM...</p>
+            <p class="boot-delay-1">AI SYSTEMS <span class="bracket-text">[READY]</span></p>
+            <p class="boot-delay-2">WEB SYSTEMS <span class="bracket-text">[READY]</span></p>
+            <p class="boot-delay-3">AUTOMATION <span class="bracket-text">[READY]</span></p>
+            <p class="boot-delay-4 accent">SYSTEM ONLINE</p>
+        </div>
+    </div>
+
+    <!-- LAYER 1: Background Cinematic Canvas -->
+    <canvas id="scroll-canvas"></canvas>
+
+    <!-- LAYER 2: Foreground Developer OS UI -->
+    <div class="ui-layer">
+        
+        <!-- OS Header HUD -->
+        <header class="hud-header reveal-on-scroll">
+            <div class="hud-brand">
+                <i data-lucide="cpu"></i>
+                CODEXSHIVAM // 001
+            </div>
+            <div class="hud-status">
+                <span class="status-dot"></span>
+                SYSTEM STATUS // ONLINE
+            </div>
+        </header>
+
+        <!-- Cinematic Hero Sequence -->
+        <section class="hero reveal-on-scroll">
+            
+            <div class="hero-top-hud">
+                <div class="hud-line">BUILD MODE // ACTIVE</div>
+                <div class="hud-line">LOCATION // INDIA</div>
+            </div>
+
+            <!-- Massive Display Typography -->
+            <div class="giant-text-container">
+                <h1 class="giant-text">
+                    <span class="word filled">I BUILD</span>
+                    <span class="word outlined text-glitch" data-text="INTELLIGENT">INTELLIGENT</span>
+                    <span class="word filled">SYSTEMS.</span>
+                </h1>
+            </div>
+            
+            <div class="hero-bottom-hud">
+                <div class="hud-line accent">STACK // AI + WEB + AUTOMATION</div>
+                <div class="hud-line">CURRENTLY EXPLORING // CYBER SECURITY</div>
+            </div>
+            
+        </section>
+
+        <!-- 01 / ABOUT THE BUILDER -->
+        <section class="about-scan reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">01</span>
+                <span class="sec-title">/ ABOUT THE BUILDER</span>
+                <div class="sec-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-identity">
+                    <h2>SHIVAM NAMDEV</h2>
+                    <h3 class="role-matrix">AI DEVELOPER <span class="cross">×</span> FULL STACK DEVELOPER</h3>
+                </div>
+                <div class="about-statement">
+                    <p class="main-statement">"I explore emerging technology by building with it."</p>
+                    <p class="sub-statement">I build AI systems, full-stack applications, automation tools and experimental projects — learning by turning ideas into working systems.</p>
+                </div>
+            </div>
+
+            <div class="methodology-flow">
+                <div class="flow-step">
+                    <i data-lucide="search"></i>
+                    <span>DISCOVER</span>
+                </div>
+                <i data-lucide="arrow-right" class="flow-arrow"></i>
+                <div class="flow-step">
+                    <i data-lucide="flask-conical"></i>
+                    <span>EXPERIMENT</span>
+                </div>
+                <i data-lucide="arrow-right" class="flow-arrow"></i>
+                <div class="flow-step">
+                    <i data-lucide="terminal-square"></i>
+                    <span>ENGINEER</span>
+                </div>
+                <i data-lucide="arrow-right" class="flow-arrow"></i>
+                <div class="flow-step accent">
+                    <i data-lucide="rocket"></i>
+                    <span>DEPLOY</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYSTEM TELEMETRY (Stats) -->
+        <section class="telemetry-dashboard reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">02</span>
+                <span class="sec-title">/ SYSTEM TELEMETRY</span>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="telemetry-grid">
+                <div class="stat">
+                    <h4>04<span class="plus">+</span></h4>
+                    <p>TECHNOLOGIES</p>
+                </div>
+                <div class="stat">
+                    <h4>10<span class="plus">+</span></h4>
+                    <p>AI PROJECTS</p>
+                </div>
+                <div class="stat">
+                    <h4>03<span class="plus">+</span></h4>
+                    <p>YEARS LEARNING</p>
+                </div>
+                <div class="stat">
+                    <h4>01.5<span class="plus">+</span></h4>
+                    <p>YEARS BUILDING</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECH STACK FIELD -->
+        <section class="tech-stack reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">03</span>
+                <span class="sec-title">/ ARCHITECTURE STACK</span>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="stack-grid">
+                <div class="tech-category">
+                    <div class="cat-header"><i data-lucide="brain-circuit"></i> AI SYSTEMS</div>
+                    <ul class="tech-list">
+                        <li>Python</li>
+                        <li>LLMs</li>
+                        <li>Groq</li>
+                        <li>AI APIs</li>
+                        <li>Automation</li>
+                    </ul>
+                </div>
+                <div class="tech-category">
+                    <div class="cat-header"><i data-lucide="layout-template"></i> WEB DEVELOPMENT</div>
+                    <ul class="tech-list">
+                        <li>TypeScript</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>HTML / CSS</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+                <div class="tech-category">
+                    <div class="cat-header"><i data-lucide="code-2"></i> CORE DEVELOPMENT</div>
+                    <ul class="tech-list">
+                        <li>Git & GitHub</li>
+                        <li>REST APIs</li>
+                        <li>System Architecture</li>
+                        <li>Desktop Development</li>
+                    </ul>
+                </div>
+                <div class="tech-category highlight">
+                    <div class="cat-header"><i data-lucide="radar"></i> EXPLORING</div>
+                    <ul class="tech-list">
+                        <li>Cyber Security</li>
+                        <li>AI Agents</li>
+                        <li>Emerging Technology</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW I BUILD (Interactive Timeline) -->
+        <section class="process reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">04</span>
+                <span class="sec-title">/ HOW I BUILD</span>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <div class="timeline-grid">
+                    <div class="process-step">
+                        <div class="step-node">01</div>
+                        <h5>DISCOVER</h5>
+                        <p>Understand the problem, technology and possibilities.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-node">02</div>
+                        <h5>EXPERIMENT</h5>
+                        <p>Prototype ideas and explore different approaches.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-node">03</div>
+                        <h5>ENGINEER</h5>
+                        <p>Turn the experiment into a working system.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-node active-node">04</div>
+                        <h5>DEPLOY</h5>
+                        <p>Refine, test and ship something real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PROJECTS SHOWCASE -->
+        <section class="featured-work reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">05</span>
+                <span class="sec-title">/ FEATURED PROJECTS</span>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="project-showcase">
+                
+                <!-- PROJECT 1 -->
+                <div class="work-card">
+                    <div class="card-visual jarvis-preview">
+                        <!-- Abstract CSS visual preview -->
+                        <div class="waveform">
+                            <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                        </div>
+                        <div class="terminal-text">> AWAITING COMMAND...</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="project-num">01</span>
+                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
+                        </div>
+                        <h2>JARVIS</h2>
+                        <h4 class="sub-desc">AI DESKTOP ASSISTANT</h4>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="work-card">
+                    <div class="card-visual studyos-preview">
+                        <div class="data-grid">
+                            <div class="d-cell"></div><div class="d-cell active"></div><div class="d-cell"></div>
+                            <div class="d-cell active"></div><div class="d-cell"></div><div class="d-cell active"></div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="project-num">02</span>
+                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
+                        </div>
+                        <h2>STUDYOS</h2>
+                        <h4 class="sub-desc">AI-POWERED PRODUCTIVITY PLATFORM</h4>
+                        <div class="tech-tags">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Web</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3 -->
+                <div class="work-card">
+                    <div class="card-visual replyflow-preview">
+                        <div class="translation-flow">
+                            <span class="blur-text">HINGLISH</span>
+                            <i data-lucide="arrow-right"></i>
+                            <span class="clear-text">ENGLISH</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="project-num">03</span>
+                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
+                        </div>
+                        <h2>REPLYFLOW</h2>
+                        <h4 class="sub-desc">HINDI / HINGLISH → NATURAL ENGLISH</h4>
+                        <div class="tech-tags">
+                            <span class="tag">Rust</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Desktop</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CURRENTLY EXPLORING -->
+        <section class="exploring reveal-on-scroll">
+            <div class="section-hud-header">
+                <span class="sec-num">06</span>
+                <span class="sec-title">/ CURRENTLY EXPLORING</span>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="explore-grid">
+                <div class="explore-item">
+                    <i data-lucide="bot"></i>
+                    <div class="ex-num">01</div>
+                    <h5>AI SYSTEMS</h5>
+                    <p>Building intelligent applications, assistants and experimental AI systems.</p>
+                </div>
+                <div class="explore-item">
+                    <i data-lucide="layers"></i>
+                    <div class="ex-num">02</div>
+                    <h5>FULL STACK</h5>
+                    <p>Exploring modern frontend, backend and application architectures.</p>
+                </div>
+                <div class="explore-item">
+                    <i data-lucide="workflow"></i>
+                    <div class="ex-num">03</div>
+                    <h5>AUTOMATION</h5>
+                    <p>Connecting tools, APIs and intelligent workflows.</p>
+                </div>
+                <div class="explore-item cyber">
+                    <i data-lucide="shield-alert"></i>
+                    <div class="ex-num">04</div>
+                    <h5>CYBER SECURITY</h5>
+                    <p>Exploring security concepts and moving toward practical cybersecurity development.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIVE SIGNAL MODULE -->
+        <div class="live-signal-module reveal-on-scroll">
+            <div class="signal-header">
+                CODEXSHIVAM // LIVE SIGNAL
+                <span class="blinking-dot"></span>
+            </div>
+            <div class="signal-body">
+                <div class="sig-row"><span>AI SYSTEMS</span> <span class="active-status">ACTIVE</span></div>
+                <div class="sig-row"><span>WEB DEVELOPMENT</span> <span class="active-status">ACTIVE</span></div>
+                <div class="sig-row"><span>AUTOMATION</span> <span class="active-status">ACTIVE</span></div>
+                <div class="sig-row"><span>SECURITY</span> <span class="exploring-status">EXPLORING</span></div>
+            </div>
+            <div class="signal-footer">BUILD STATE // EXPERIMENTAL</div>
+        </div>
+
+        <!-- CONTACT CTA -->
+        <section class="contact-cta reveal-on-scroll">
+            <h1 class="cta-huge">LET'S BUILD<br>SOMETHING REAL.</h1>
+            <p class="cta-sub">"Have an idea, experiment or project in mind?<br>Let's turn it into something real."</p>
+            
+            <div class="contact-links">
+                <a href="mailto:iqpvy2008@gmail.com" class="magnetic-link">
+                    <span class="l-label">EMAIL</span>
+                    <span class="l-value">iqpvy2008@gmail.com</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+                <a href="https://github.com/shivamxcode2008" target="_blank" class="magnetic-link">
+                    <span class="l-label">GITHUB</span>
+                    <span class="l-value">github.com/shivamxcode2008</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="f-brand">CODEXSHIVAM</div>
+            <div class="f-stack">AI • WEB • AUTOMATION</div>
+            <div class="f-motto">
+                BUILD.<br>BREAK.<br>LEARN.<br>REPEAT.
+            </div>
+            <div class="f-copy">© 2026 Shivam Namdev</div>
+        </footer>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+      lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
