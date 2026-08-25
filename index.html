@@ -28,11 +28,10 @@
     <!-- LAYER 1: Background Cinematic Canvas -->
     <canvas id="scroll-canvas"></canvas>
 
-    <!-- LAYER 2: Foreground Developer OS UI -->
-    <div class="ui-layer">
-        
+    <!-- GLOBAL HUD SYSTEM -->
+    <div id="global-hud">
         <!-- OS Header HUD -->
-        <header class="hud-header reveal-on-scroll">
+        <header class="hud-header">
             <div class="hud-brand">
                 <i data-lucide="cpu"></i>
                 CODEXSHIVAM // 001
@@ -43,7 +42,27 @@
             </div>
         </header>
 
-        <!-- Cinematic Hero Sequence -->
+        <!-- GLOBAL NAVIGATION -->
+        <nav id="global-nav" class="hud-nav">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-target="view-home">HOME</a></li>
+                <li><a href="#about" class="nav-link" data-target="view-about">ABOUT</a></li>
+                <li><a href="#projects" class="nav-link" data-target="view-projects">PROJECTS</a></li>
+            </ul>
+            <div class="nav-line"></div>
+        </nav>
+    </div>
+
+    <!-- VIEWS CONTAINER -->
+    <div id="app-views">
+        
+        <!-- =========================================
+             VIEW: HOME 
+             ========================================= -->
+        <div id="view-home" class="view active">
+            <!-- LAYER 2: Foreground Developer OS UI -->
+            <div class="ui-layer">
+                <!-- Cinematic Hero Sequence -->
         <section class="hero reveal-on-scroll">
             
             <div class="hero-top-hud">
@@ -229,75 +248,75 @@
                 <div class="sec-line"></div>
             </div>
 
-            <div class="project-showcase">
+            <div class="home-project-grid">
                 
-                <!-- PROJECT 1 -->
-                <div class="work-card">
-                    <div class="card-visual jarvis-preview">
-                        <!-- Abstract CSS visual preview -->
-                        <div class="waveform">
-                            <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
-                        </div>
-                        <div class="terminal-text">> AWAITING COMMAND...</div>
-                    </div>
-                    <div class="card-content">
-                        <div class="card-top">
-                            <span class="project-num">01</span>
-                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
-                        </div>
-                        <h2>JARVIS</h2>
-                        <h4 class="sub-desc">AI DESKTOP ASSISTANT</h4>
-                        <div class="tech-tags">
+                <!-- PROJECT 1: JARVIS -->
+                <div class="hpc-card reveal-blur stagger-1">
+                    <div class="hpc-info">
+                        <span class="hpc-num">01</span>
+                        <h3>JARVIS</h3>
+                        <p class="hpc-desc">AI DESKTOP ASSISTANT</p>
+                        <div class="hpc-tags">
                             <span class="tag">Python</span>
                             <span class="tag">AI</span>
                             <span class="tag">Automation</span>
                         </div>
                     </div>
-                </div>
-
-                <!-- PROJECT 2 -->
-                <div class="work-card">
-                    <div class="card-visual studyos-preview">
-                        <div class="data-grid">
-                            <div class="d-cell"></div><div class="d-cell active"></div><div class="d-cell"></div>
-                            <div class="d-cell active"></div><div class="d-cell"></div><div class="d-cell active"></div>
+                    <div class="hpc-visual">
+                        <div class="hpc-jrv-ui">
+                            <div class="hpc-jrv-header">
+                                <span class="hpc-jrv-dot"></span> SYSTEM ONLINE
+                            </div>
+                            <div class="hpc-jrv-modules">
+                                <span class="active">CORE</span>
+                                <span>VOICE</span>
+                                <span>VISION</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="card-content">
-                        <div class="card-top">
-                            <span class="project-num">02</span>
-                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
-                        </div>
-                        <h2>STUDYOS</h2>
-                        <h4 class="sub-desc">AI-POWERED PRODUCTIVITY PLATFORM</h4>
-                        <div class="tech-tags">
+                </div>
+
+                <!-- PROJECT 2: STUDYOS -->
+                <div class="hpc-card reveal-blur stagger-2">
+                    <div class="hpc-info">
+                        <span class="hpc-num">02</span>
+                        <h3>STUDYOS</h3>
+                        <p class="hpc-desc">AI-POWERED PRODUCTIVITY</p>
+                        <div class="hpc-tags">
                             <span class="tag">TypeScript</span>
-                            <span class="tag">AI</span>
                             <span class="tag">Web</span>
                         </div>
                     </div>
-                </div>
-
-                <!-- PROJECT 3 -->
-                <div class="work-card">
-                    <div class="card-visual replyflow-preview">
-                        <div class="translation-flow">
-                            <span class="blur-text">HINGLISH</span>
-                            <i data-lucide="arrow-right"></i>
-                            <span class="clear-text">ENGLISH</span>
+                    <div class="hpc-visual">
+                        <div class="hpc-sos-ui">
+                            <div class="hpc-sos-sidebar"></div>
+                            <div class="hpc-sos-main">
+                                <div class="hpc-sos-grid">
+                                    <div class="hpc-sos-cell"></div>
+                                    <div class="hpc-sos-cell active"></div>
+                                </div>
+                                <div class="hpc-sos-bar"><div class="hpc-sos-fill"></div></div>
+                            </div>
                         </div>
                     </div>
-                    <div class="card-content">
-                        <div class="card-top">
-                            <span class="project-num">03</span>
-                            <a href="#" class="github-link"><i data-lucide="github"></i></a>
-                        </div>
-                        <h2>REPLYFLOW</h2>
-                        <h4 class="sub-desc">HINDI / HINGLISH → NATURAL ENGLISH</h4>
-                        <div class="tech-tags">
+                </div>
+
+                <!-- PROJECT 3: REPLYFLOW -->
+                <div class="hpc-card reveal-blur stagger-3">
+                    <div class="hpc-info">
+                        <span class="hpc-num">03</span>
+                        <h3>REPLYFLOW</h3>
+                        <p class="hpc-desc">HINGLISH → ENGLISH</p>
+                        <div class="hpc-tags">
                             <span class="tag">Rust</span>
-                            <span class="tag">AI</span>
                             <span class="tag">Desktop</span>
+                        </div>
+                    </div>
+                    <div class="hpc-visual">
+                        <div class="hpc-rf-ui">
+                            <div class="hpc-rf-in">kal meeting hai kya?</div>
+                            <i data-lucide="arrow-down" class="hpc-rf-arrow"></i>
+                            <div class="hpc-rf-out">Is there a meeting scheduled for tomorrow?</div>
                         </div>
                     </div>
                 </div>
@@ -383,9 +402,504 @@
                 BUILD.<br>BREAK.<br>LEARN.<br>REPEAT.
             </div>
             <div class="f-copy">© 2026 Shivam Namdev</div>
-        </footer>
+            </footer>
 
-    </div>
+        </div> <!-- End ui-layer -->
+        </div> <!-- End view-home -->
+        
+        <!-- =========================================
+             VIEW: ABOUT 
+             ========================================= -->
+        <div id="view-about" class="view">
+            <div class="ui-layer about-layer">
+                
+                <section class="about-cinematic reveal-on-scroll">
+                    <div class="giant-text-container">
+                        <h1 class="giant-text">
+                            <span class="word filled">MY</span>
+                            <span class="word outlined" data-text="STORY">STORY</span>
+                        </h1>
+                    </div>
+                    
+                    <div class="story-content">
+                        
+                        <!-- 01 PROFILE -->
+                        <div class="about-section reveal-blur stagger-1">
+                            <div class="section-hud-header">
+                                <span class="sec-num">01 //</span> PROFILE
+                                <div class="sec-line"></div>
+                            </div>
+                            <p class="lead-story">"I explore emerging technology by building with it."</p>
+                            <p class="reading-width">I started with a curiosity for how systems operate, which quickly evolved into a passion for building them. I am fundamentally driven by the desire to turn abstract ideas into functional, intelligent applications.</p>
+                        </div>
+
+                        <!-- 02 HOW I BUILD -->
+                        <div class="about-section reveal-blur">
+                            <div class="section-hud-header">
+                                <span class="sec-num">02 //</span> HOW I BUILD
+                                <div class="sec-line"></div>
+                            </div>
+                            <div class="build-grid">
+                                <div class="build-item">
+                                    <h4 class="l-label">WEB DEVELOPMENT</h4>
+                                    <p class="reading-width">I build robust, high-performance user interfaces focusing on semantic structure, fluid animations, and premium UX. Code is poetry, and the DOM is the canvas.</p>
+                                </div>
+                                <div class="build-item">
+                                    <h4 class="l-label">AI SYSTEMS</h4>
+                                    <p class="reading-width">I integrate Large Language Models into automated workflows. Rather than treating AI as a novelty, I build interfaces that use it as a seamless processing engine.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 03 CURRENT DIRECTION -->
+                        <div class="about-section reveal-blur">
+                            <div class="section-hud-header">
+                                <span class="sec-num">03 //</span> CURRENT DIRECTION
+                                <div class="sec-line"></div>
+                            </div>
+                            <p class="reading-width">Currently, I am expanding my knowledge into Cybersecurity. I believe that to build resilient systems, one must first study exactly how they can be broken. My goal is to bridge the gap between application development and defensive architecture.</p>
+                        </div>
+
+                        <!-- 04 STACK -->
+                        <div class="about-section reveal-clip">
+                            <div class="section-hud-header">
+                                <span class="sec-num">04 //</span> STACK
+                                <div class="sec-line"></div>
+                            </div>
+                            <div class="stack-hud">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">Rust</span>
+                                <span class="tag">Groq API</span>
+                                <span class="tag">Git/GitHub</span>
+                                <span class="tag">Automation</span>
+                            </div>
+                        </div>
+
+                        <!-- 05 PHILOSOPHY -->
+                        <div class="about-section reveal-blur">
+                            <div class="section-hud-header">
+                                <span class="sec-num">05 //</span> PHILOSOPHY
+                                <div class="sec-line"></div>
+                            </div>
+                            <p class="reading-width">Build. Break. Learn. Repeat. Every project is an experiment and a stepping stone to understanding the next layer of complexity.</p>
+                        </div>
+
+                        <!-- 06 SYSTEM PROFILE -->
+                        <div class="about-section reveal-blur">
+                            <div class="section-hud-header">
+                                <span class="sec-num">06 //</span> SYSTEM PROFILE
+                                <div class="sec-line"></div>
+                            </div>
+                            
+                            <div class="about-system-profile">
+                                <div class="asp-col">
+                                    <h4 class="l-label">CURRENTLY BUILDING</h4>
+                                    <ul class="asp-list">
+                                        <li><i data-lucide="bot"></i> AI Orchestration Systems</li>
+                                        <li><i data-lucide="workflow"></i> Desktop Automation Tools</li>
+                                        <li><i data-lucide="layout-template"></i> Premium Web Experiences</li>
+                                    </ul>
+                                </div>
+                                <div class="asp-col">
+                                    <h4 class="l-label">DEVELOPER STACK</h4>
+                                    <div class="asp-grid">
+                                        <div class="asp-item">
+                                            <span>LANGUAGES</span>
+                                            <p>Python, TypeScript, JavaScript, Rust</p>
+                                        </div>
+                                        <div class="asp-item">
+                                            <span>FOCUS</span>
+                                            <p>AI, Automation, Developer Tools, Cyber Security</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                
+                <footer class="footer">
+                    <div class="f-brand">CODEXSHIVAM</div>
+                    <div class="f-copy">© 2026 Shivam Namdev</div>
+                </footer>
+            </div>
+        </div> <!-- End view-about -->
+
+        <!-- =========================================
+             VIEW: PROJECTS
+             ========================================= -->
+        <div id="view-projects" class="view">
+            <div class="ui-layer">
+                
+                <section class="projects-cinematic reveal-on-scroll">
+                    <div class="giant-text-container">
+                        <h1 class="giant-text">
+                            <span class="word filled">THE</span>
+                            <span class="word outlined" data-text="SYSTEMS">SYSTEMS</span>
+                        </h1>
+                    </div>
+                    
+                    <div class="project-showcase">
+                        
+                        <!-- PROJECT 1: STUDYOS -->
+                        <div class="work-card reveal-blur stagger-1" data-project="studyos">
+                            <div class="card-header">
+                                <div class="card-top">
+                                    <span class="project-num">01 // STUDYOS</span>
+                                </div>
+                                <h2>STUDYOS</h2>
+                                <h4 class="sub-desc">AI-POWERED PERSONAL STUDY OPERATING SYSTEM.</h4>
+                            </div>
+                            
+                            <div class="card-visual cinematic-showcase studyos-theme" id="showcase-studyos">
+                                <div class="sos-app">
+                                    <aside class="sos-sidebar">
+                                        <div class="sos-logo">StudyOS</div>
+                                        <nav class="sos-nav">
+                                            <div class="s-nav-item active">Dashboard</div>
+                                            <div class="s-nav-item">Tasks</div>
+                                            <div class="s-nav-item">Subjects</div>
+                                            <div class="s-nav-item">Notes</div>
+                                            <div class="s-nav-item">Planner</div>
+                                            <div class="s-nav-item">Focus</div>
+                                            <div class="s-nav-item">Analytics</div>
+                                        </nav>
+                                        <div class="sos-user">
+                                            <div class="sos-avatar"></div>
+                                            <div class="sos-uname">Student</div>
+                                        </div>
+                                    </aside>
+                                    <main class="sos-main">
+                                        <header class="sos-header">
+                                            <div class="sos-greeting">Good morning, Student.</div>
+                                            <div class="sos-date">Monday, Oct 24</div>
+                                        </header>
+                                        <div class="sos-metrics">
+                                            <div class="sos-metric">
+                                                <div class="m-val">3</div>
+                                                <div class="m-lbl">Due Today</div>
+                                            </div>
+                                            <div class="sos-metric">
+                                                <div class="m-val sos-counter">0</div>
+                                                <div class="m-lbl">Completed</div>
+                                            </div>
+                                            <div class="sos-metric">
+                                                <div class="m-val">2h 30m</div>
+                                                <div class="m-lbl">Focus Time</div>
+                                            </div>
+                                            <div class="sos-metric highlight">
+                                                <div class="m-val sos-percent">0%</div>
+                                                <div class="m-lbl">Completion Rate</div>
+                                            </div>
+                                        </div>
+                                        <div class="sos-content-grid">
+                                            <div class="sos-card sos-progress">
+                                                <div class="c-title">Today's Progress</div>
+                                                <div class="c-bar-bg"><div class="c-bar-fill"></div></div>
+                                                <div class="c-tasks">
+                                                    <div class="c-task done"><div class="chk"></div> Read Chapter 4</div>
+                                                    <div class="c-task active"><div class="chk"></div> Write Essay Draft</div>
+                                                    <div class="c-task pending"><div class="chk"></div> Review Notes</div>
+                                                </div>
+                                            </div>
+                                            <div class="sos-card sos-upcoming">
+                                                <div class="c-title">Upcoming Tasks</div>
+                                                <div class="c-line">Physics Lab Report <span class="c-date">Tomorrow</span></div>
+                                                <div class="c-line">History Quiz <span class="c-date">Wed</span></div>
+                                                <div class="c-line">Math Assignment <span class="c-date">Fri</span></div>
+                                            </div>
+                                        </div>
+                                    </main>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="tech-tags">
+                                    <span class="tag">TypeScript</span>
+                                    <span class="tag">AI</span>
+                                </div>
+                                <a href="#studyos" class="nav-link btn-explore" data-target="view-studyos">[ EXPLORE PROJECT ]</a>
+                            </div>
+                        </div>
+
+                        <!-- PROJECT 2: JARVIS -->
+                        <div class="work-card reveal-blur stagger-2" data-project="jarvis">
+                            <div class="card-header">
+                                <div class="card-top">
+                                    <span class="project-num">02 // JARVIS</span>
+                                </div>
+                                <h2>JARVIS</h2>
+                                <h4 class="sub-desc">AI DESKTOP ASSISTANT FOR REPETITIVE WORKFLOWS.</h4>
+                            </div>
+                            
+                            <div class="card-visual cinematic-showcase jarvis-theme" id="showcase-jarvis">
+                                <div class="jrv-app">
+                                    <header class="jrv-header">
+                                        <div class="jrv-logo">JARVIS <span>OS</span></div>
+                                        <div class="jrv-status-bar">
+                                            <span class="st-dot"></span> SYSTEM ONLINE
+                                        </div>
+                                    </header>
+                                    <main class="jrv-main">
+                                        <div class="jrv-center">
+                                            <div class="jrv-orb">
+                                                <div class="jrv-orb-inner"></div>
+                                                <div class="jrv-orb-ring r1"></div>
+                                                <div class="jrv-orb-ring r2"></div>
+                                            </div>
+                                        </div>
+                                        <div class="jrv-panels">
+                                            <div class="jrv-panel left">
+                                                <div class="p-title">CAPABILITIES</div>
+                                                <div class="p-item active">VOICE RECOGNITION</div>
+                                                <div class="p-item active">VISION API</div>
+                                                <div class="p-item">SYSTEM CONTROL</div>
+                                            </div>
+                                            <div class="jrv-panel right">
+                                                <div class="p-title">ACTIVITY LOG</div>
+                                                <div class="j-log">[SYS] Init Core... OK</div>
+                                                <div class="j-log">[SYS] Awaiting input...</div>
+                                            </div>
+                                        </div>
+                                        <div class="jrv-chat">
+                                            <div class="j-msg user"><span class="j-arrow">></span> <span class="j-type"></span><span class="j-cursor">_</span></div>
+                                            <div class="j-msg ai"></div>
+                                            <div class="j-cards">
+                                                <div class="j-card">EXTRACT DATA</div>
+                                                <div class="j-card">SUMMARIZE</div>
+                                                <div class="j-card">EXECUTE</div>
+                                            </div>
+                                        </div>
+                                    </main>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="tech-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Groq API</span>
+                                </div>
+                                <a href="#jarvis" class="nav-link btn-explore" data-target="view-jarvis">[ EXPLORE PROJECT ]</a>
+                            </div>
+                        </div>
+
+                        <!-- PROJECT 3: REPLYFLOW -->
+                        <div class="work-card reveal-blur stagger-3" data-project="replyflow">
+                            <div class="card-header">
+                                <div class="card-top">
+                                    <span class="project-num">03 // REPLYFLOW</span>
+                                </div>
+                                <h2>REPLYFLOW</h2>
+                                <h4 class="sub-desc">HINGLISH TO ENGLISH AI TRANSLATION ENGINE.</h4>
+                            </div>
+                            
+                            <div class="card-visual cinematic-showcase replyflow-theme" id="showcase-replyflow">
+                                <div class="rf-app">
+                                    <header class="rf-header">
+                                        <div class="rf-logo">ReplyFlow</div>
+                                        <div class="rf-sub">Hinglish to English AI</div>
+                                        <div class="rf-settings">⚙ Settings ▾</div>
+                                    </header>
+                                    <main class="rf-main">
+                                        <div class="rf-section">
+                                            <label>Original Message</label>
+                                            <div class="rf-box rf-input">
+                                                <span class="rf-typing"></span><span class="rf-cursor">|</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="rf-controls">
+                                            <div class="rf-convert-btn">
+                                                <span class="rf-btn-text">Convert</span>
+                                                <div class="rf-loader"></div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="rf-section">
+                                            <label>Generated Reply</label>
+                                            <div class="rf-box rf-output">
+                                                <span class="rf-morph"></span>
+                                            </div>
+                                            <div class="rf-actions">
+                                                <div class="rf-btn-group">
+                                                    <button class="rf-btn primary">Copy</button>
+                                                    <button class="rf-btn">Copy & Clear</button>
+                                                </div>
+                                                <div class="rf-btn-group rf-modifiers">
+                                                    <button class="rf-chip">Make Shorter</button>
+                                                    <button class="rf-chip">More Casual</button>
+                                                    <button class="rf-chip active">More Professional</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </main>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="tech-tags">
+                                    <span class="tag">Prompt Chaining</span>
+                                </div>
+                                <a href="#replyflow" class="nav-link btn-explore" data-target="view-replyflow">[ EXPLORE PROJECT ]</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                
+                <footer class="footer">
+                    <div class="f-brand">CODEXSHIVAM</div>
+                    <div class="f-copy">© 2026 Shivam Namdev</div>
+                </footer>
+            </div>
+        </div> <!-- End view-projects -->
+
+        <!-- =========================================
+             VIEW: STUDYOS
+             ========================================= -->
+        <div id="view-studyos" class="view project-detail-view">
+            <div class="ui-layer about-layer">
+                
+                <div class="cinematic-preview-container" id="preview-studyos">
+                    <!-- Pure CSS/DOM Animation injected via JS -->
+                </div>
+
+                <div class="project-details-content reveal-blur stagger-1">
+                    <div class="card-top" style="margin-bottom: 2rem;">
+                        <span class="project-num">01 // STUDYOS</span>
+                        <span class="project-type">STATUS // COMPLETED</span>
+                    </div>
+                    <h2>STUDYOS</h2>
+                    <p class="lead-story">AI-POWERED PERSONAL STUDY OPERATING SYSTEM.</p>
+                    
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">01 //</span> OVERVIEW
+                            <div class="sec-line"></div>
+                        </div>
+                        <p class="reading-width">StudyOS is a unified workspace designed to intelligently categorize, synthesize, and manage study materials using artificial intelligence. It acts as a digital brain for students and researchers.</p>
+                    </div>
+
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">02 //</span> WHY I BUILT IT
+                            <div class="sec-line"></div>
+                        </div>
+                        <p class="reading-width">Information fragmentation is a massive problem. Students often have notes scattered across Google Docs, local files, and handwritten notebooks. I wanted to build a single hub that not only stores information but actively helps in retrieving and understanding it.</p>
+                    </div>
+
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">03 //</span> HOW IT WORKS
+                            <div class="sec-line"></div>
+                        </div>
+                        <p class="reading-width">The system uses a document ingestion pipeline that extracts text from various formats, chunks it, and passes it through an LLM to generate summaries, key terms, and interconnected knowledge graphs.</p>
+                    </div>
+
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">04 //</span> TECH STACK
+                            <div class="sec-line"></div>
+                        </div>
+                        <div class="stack-hud">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Vector DB</span>
+                            <span class="tag">LLM API</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section" style="margin-top: 5rem; text-align: center;">
+                        <a href="#projects" class="nav-link btn-explore" data-target="view-projects">[ ← RETURN TO PROJECTS ]</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================
+             VIEW: JARVIS
+             ========================================= -->
+        <div id="view-jarvis" class="view project-detail-view">
+            <div class="ui-layer about-layer">
+                
+                <div class="cinematic-preview-container" id="preview-jarvis">
+                    <!-- Pure CSS/DOM Animation injected via JS -->
+                </div>
+
+                <div class="project-details-content reveal-blur stagger-1">
+                    <div class="card-top" style="margin-bottom: 2rem;">
+                        <span class="project-num">02 // JARVIS</span>
+                        <span class="project-type">STATUS // ACTIVE DEVELOPMENT</span>
+                    </div>
+                    <h2>JARVIS</h2>
+                    <p class="lead-story">AI DESKTOP ASSISTANT FOR REPETITIVE WORKFLOWS.</p>
+                    
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">01 //</span> OVERVIEW
+                            <div class="sec-line"></div>
+                        </div>
+                        <p class="reading-width">Jarvis is a voice and text-controlled OS automation tool that hooks into native system APIs to perform complex sequences of actions, powered by the extreme speed of the Groq LLM API.</p>
+                    </div>
+
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">02 //</span> TECH STACK
+                            <div class="sec-line"></div>
+                        </div>
+                        <div class="stack-hud">
+                            <span class="tag">Python</span>
+                            <span class="tag">Groq API</span>
+                            <span class="tag">OS Libraries</span>
+                        </div>
+                    </div>
+
+                    <div class="project-section" style="margin-top: 5rem; text-align: center;">
+                        <a href="#projects" class="nav-link btn-explore" data-target="view-projects">[ ← RETURN TO PROJECTS ]</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================
+             VIEW: REPLYFLOW
+             ========================================= -->
+        <div id="view-replyflow" class="view project-detail-view">
+            <div class="ui-layer about-layer">
+                
+                <div class="cinematic-preview-container" id="preview-replyflow">
+                    <!-- Pure CSS/DOM Animation injected via JS -->
+                </div>
+
+                <div class="project-details-content reveal-blur stagger-1">
+                    <div class="card-top" style="margin-bottom: 2rem;">
+                        <span class="project-num">03 // REPLYFLOW</span>
+                        <span class="project-type">STATUS // COMPLETED</span>
+                    </div>
+                    <h2>REPLYFLOW</h2>
+                    <p class="lead-story">HINGLISH TO ENGLISH AI TRANSLATION ENGINE.</p>
+                    
+                    <div class="project-section">
+                        <div class="section-hud-header">
+                            <span class="sec-num">01 //</span> OVERVIEW
+                            <div class="sec-line"></div>
+                        </div>
+                        <p class="reading-width">A specialized pipeline that understands the nuance, slang, and context of casual Hinglish (Hindi + English) text and reformats it into highly professional, context-aware English emails or messages.</p>
+                    </div>
+
+                    <div class="project-section" style="margin-top: 5rem; text-align: center;">
+                        <a href="#projects" class="nav-link btn-explore" data-target="view-projects">[ ← RETURN TO PROJECTS ]</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- End app-views -->
 
     <!-- Initialize Lucide Icons -->
     <script>
